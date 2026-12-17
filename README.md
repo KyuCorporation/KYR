@@ -257,3 +257,7 @@ Configuração de segurança da implantação (em todos os serviços expostos à
 - Cotas diárias por API no Google Cloud Console, como teto final de gasto.
 
 > ⚠️ O free tier do Render hiberna os serviços após períodos de inatividade. A primeira requisição após um tempo parado pode levar até 50s para responder.
+
+## 📄 Licença
+
+O código do KYR é distribuído sob a licença Apache 2.0. Veja o arquivo [LICENSE](LICENSE).
